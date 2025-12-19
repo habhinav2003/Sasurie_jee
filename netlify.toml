@@ -3,9 +3,10 @@
 
 [build]
   # Build command runs both frontend and backend builds
-  command = "npm run build"
+  command = "cd frontend && npm run build"
   # Publish directory for the frontend
   publish = "frontend/dist"
+  base = "."
   
 [build.environment]
   NODE_VERSION = "18.17.0"
